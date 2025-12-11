@@ -1,0 +1,7 @@
+joglproject2.TrompoSimple
+joglproject2.Trompo3D$1
+joglproject2.TrompoRealista
+joglproject2.TrompoSimple$1
+joglproject2.Trompo3D
+com.mycompany.joglproject.Trompo3D
+joglproject2.TrompoRealista$1
